@@ -1,0 +1,3 @@
+Selling your own home can be a rewarding and cost-effective process. By taking charge of the sale, you avoid agent commissions and maintain full control over pricing, negotiations, and timelines. With proper preparation, including staging, marketing, and legal paperwork, you can successfully navigate the real estate market. Whether you’re looking for a fast sale or a higher price, selling independently allows flexibility and potential financial gain.
+
+**[sell your own home](https://www.salebyhomeowner.com.au/)**
